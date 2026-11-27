@@ -5,6 +5,9 @@ in
 {
   configs.telescope = {
     # https://github.com/nvim-telescope/telescope.nvim/blob/master/lua/telescope/mappings.lua
+    plugins = with pkgs.vimPlugins; [
+      telescope-file-browser-nvim
+    ];
     keymaps = map (nix2nvimrc.toKeymap { silent = true; }) [
       # override ck3d
       [
